@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  /* These generate utilities like text-finance-dark, bg-finance-primary, etc. */
+  --color-finance-dark: #0F172A;
+  --color-finance-primary: #1E293B;
+  --color-finance-light: #F8FAFC;
+  --color-finance-accent: #D97706;
+  --color-finance-muted: #64748B;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Merriweather", serif;
+
+  /* These generate utilities like animate-fade-in-up */
+  --animate-fade-in-up: fade-in-up 0.8s ease-out;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-slow: pulse-slow 8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  @keyframes fade-in-up {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+  }
+
+  @keyframes pulse-slow {
+    0%, 100% { opacity: 0.2; }
+    50% { opacity: 0.05; }
+  }
+}
+
+/* Base Styles */
+body {
+  background-color: var(--color-finance-light);
+  color: var(--color-finance-dark);
+  -webkit-font-smoothing: antialiased;
+}
