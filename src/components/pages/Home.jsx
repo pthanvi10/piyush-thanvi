@@ -18,14 +18,15 @@ const Home = () => {
           {/* Text Content */}
           <div className="lg:col-span-7 lg:pr-10 text-center lg:text-left pt-8 lg:pt-0">
             <span className="text-finance-accent font-semibold tracking-wider uppercase text-xs md:text-sm mb-4 block">
-              Legal, Finance & Compliance Professional
+              CAPITAL MARKETS, REGULATORY OPERATIONS & COMPLIANCE PROFESSIONAL  
             </span>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold text-finance-dark leading-tight mb-6 tracking-tight">
-              Strategic Advisory. <br />
-              <span className="text-finance-primary">Risk Mitigation.</span>
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-bold text-finance-dark leading-tight mb-6 tracking-tight">
+              Driving Operational Excellence.  <br />
+              <span className="text-finance-primary">Delivering Regulatory Confidence.</span>
             </h1>
-            <p className="text-base sm:text-lg text-finance-muted mb-8 max-w-lg mx-auto lg:mx-0">
-              Dedicated expert in navigating complex financial regulations, ensuring robust corporate governance, and delivering decisive legal counsel.
+            <p className="text-justify text-base sm:text-lg text-finance-muted mb-8 max-w-lg mx-auto lg:mx-0">
+              
+Capital Markets Operations professional with 2+ years of experience supporting securities operations, issuer onboarding, regulatory documentation, and compliance within a SEBI-regulated financial institution. Experienced in validating corporate and regulatory information, managing end-to-end ISIN lifecycle processes, ensuring data integrity, maintaining audit-ready documentation, and collaborating with cross-functional stakeholders to deliver accurate, compliant, and risk-controlled operational outcomes. Passionate about strengthening operational controls, improving process efficiency, and contributing to global financial institutions through disciplined execution and continuous learning.
             </p>
             
             {/* Action Buttons */}
@@ -34,7 +35,7 @@ const Home = () => {
                 href="#contact" 
                 className="bg-finance-dark text-white px-8 py-3.5 rounded-xl shadow-lg hover:bg-finance-primary hover:-translate-y-0.5 transition-all duration-300 font-medium text-sm text-center"
               >
-                Request Consultation
+                Let's Connect
               </a>
               
               <a 
